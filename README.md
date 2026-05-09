@@ -37,8 +37,8 @@ Screenshots are coming soon. If you try the app, please open an issue or PR with
 
 The easiest way for non-developers is a `.dmg` from GitHub Releases.
 
-1. Open the latest release: https://github.com/hardikdhingra150/Mac-Preview-Studio/releases/latest
-2. Download `MacPreview-Studio.dmg`.
+1. Visit the website: https://hardikdhingra150.github.io/Mac-Preview-Studio/
+2. Click `Download DMG for macOS`.
 3. Open the DMG and drag `MacPreview Studio.app` to Applications.
 4. Launch the app.
 
