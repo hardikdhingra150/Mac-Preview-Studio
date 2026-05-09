@@ -33,6 +33,17 @@ Screenshots are coming soon. If you try the app, please open an issue or PR with
 - Swift 6 toolchain.
 - Xcode recommended for development.
 
+## Download The App
+
+The easiest way for non-developers is a `.dmg` from GitHub Releases.
+
+1. Open the latest release: https://github.com/hardikdhingra150/Mac-Preview-Studio/releases/latest
+2. Download `MacPreview-Studio.dmg`.
+3. Open the DMG and drag `MacPreview Studio.app` to Applications.
+4. Launch the app.
+
+Note: early builds are not Apple-notarized yet. macOS may warn that the app is from an unidentified developer. A paid Apple Developer account is needed for proper signing/notarization.
+
 ## Run Locally
 
 ```bash
