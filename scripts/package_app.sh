@@ -7,14 +7,16 @@ APP_DIR="$ROOT_DIR/dist/MacPreview Studio.app"
 ZIP_PATH="$ROOT_DIR/dist/MacPreview-Studio-macOS.zip"
 CONTENTS_DIR="$APP_DIR/Contents"
 MACOS_DIR="$CONTENTS_DIR/MacOS"
+RESOURCES_DIR="$CONTENTS_DIR/Resources"
 
 swift build -c release --product MacPreviewStudio
 
 rm -rf "$APP_DIR"
 rm -f "$ZIP_PATH"
-mkdir -p "$MACOS_DIR"
+mkdir -p "$MACOS_DIR" "$RESOURCES_DIR"
 cp "$BUILD_DIR/MacPreviewStudio" "$MACOS_DIR/MacPreviewStudio"
 cp "$ROOT_DIR/Packaging/MacPreviewStudio-Info.plist" "$CONTENTS_DIR/Info.plist"
+codesign --force --deep --sign - "$APP_DIR"
 
 echo "Built $APP_DIR"
 (
